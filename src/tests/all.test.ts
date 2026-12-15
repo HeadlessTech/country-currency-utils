@@ -760,3 +760,16 @@ test("Test amount display on currency code", () => {
     }),
   ).toBe("Tk-1123");
 });
+
+test.each([
+  "BIF", "DJF", "GNF", "ISK", "JPY", "KMF", "KRW",
+  "PYG", "RWF", "UGX", "VND", "XAF", "XOF",
+])("%s rounds and formats amounts in whole units", (code) => {
+  expect(getCurrencyData(code)).toMatchObject({
+    decimals: 0,
+    decimalsCompact: 0,
+  });
+  expect(getFixedAmountOnCurrencyCode(1234.567, code)).toBe(1235);
+  expect(getFormattedAmountOnCurrencyCode(1000, code)).toBe("1,000");
+  expect(getFormattedAmountOnCurrencyCode(1234.567, code)).toBe("1,235");
+});
