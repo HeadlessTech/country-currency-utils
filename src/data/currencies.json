@@ -205,8 +205,8 @@
     "symbolPreferred": "FBu",
     "minorSingle": "Centime",
     "minorPlural": "Centimes",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "BMD": {
@@ -485,8 +485,8 @@
     "symbolPreferred": "ف.ج.",
     "minorSingle": "Centime",
     "minorPlural": "Centimes",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "DKK": {
@@ -695,8 +695,8 @@
     "symbolPreferred": "FG",
     "minorSingle": "Centime",
     "minorPlural": "Centimes",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "GTQ": {
@@ -877,8 +877,8 @@
     "symbolPreferred": "kr",
     "minorSingle": "Aurar",
     "minorPlural": "Aurar",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "JMD": {
@@ -919,8 +919,8 @@
     "symbolPreferred": "¥",
     "minorSingle": "Sen",
     "minorPlural": "Sen",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "KES": {
@@ -975,8 +975,8 @@
     "symbolPreferred": "CF",
     "minorSingle": "Centime",
     "minorPlural": "Centimes",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "KPW": {
@@ -1003,8 +1003,8 @@
     "symbolPreferred": "₩",
     "minorSingle": "Jeon",
     "minorPlural": "Jeon",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "KWD": {
@@ -1535,8 +1535,8 @@
     "symbolPreferred": "₲",
     "minorSingle": "Centimo",
     "minorPlural": "Centimos",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "QAR": {
@@ -1605,8 +1605,8 @@
     "symbolPreferred": "R₣",
     "minorSingle": "Centime",
     "minorPlural": "Centimes",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "SAR": {
@@ -1955,8 +1955,8 @@
     "symbolPreferred": "Sh",
     "minorSingle": "Cent",
     "minorPlural": "Cents",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "USD": {
@@ -2025,8 +2025,8 @@
     "symbolPreferred": "₫",
     "minorSingle": "Hào",
     "minorPlural": "Hào",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "VUV": {
@@ -2067,8 +2067,8 @@
     "symbolPreferred": "Fr.",
     "minorSingle": "Centime",
     "minorPlural": "Centimes",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "XCD": {
@@ -2095,8 +2095,8 @@
     "symbolPreferred": "₣",
     "minorSingle": "Centime",
     "minorPlural": "Centimes",
-    "decimals": 2,
-    "decimalsCompact": 2,
+    "decimals": 0,
+    "decimalsCompact": 0,
     "digitGrouping": 3
   },
   "XPF": {
